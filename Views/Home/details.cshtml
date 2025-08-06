@@ -1,0 +1,18 @@
+@model BlogApp.Models.BlogPost
+
+@{
+    ViewData["Title"] = "Blog Post Details";
+}
+
+<h2>Blog Post Details</h2>
+
+<div>
+    <strong>Title:</strong> @Model.Title <br />
+    <strong>Content:</strong> @Model.Content <br />
+    <strong>Created At:</strong> @Model.CreatedAt
+</div>
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a>
+    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+</p>

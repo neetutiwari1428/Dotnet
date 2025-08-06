@@ -276,3 +276,4 @@
 /home/dell/Desktop/Neetu/DOTNET/BlogApp/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Scripting.resources.dll
 /home/dell/Desktop/Neetu/DOTNET/BlogApp/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Scripting.resources.dll
 /home/dell/Desktop/Neetu/DOTNET/BlogApp/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Scripting.resources.dll
+/home/dell/Desktop/Neetu/DOTNET/BlogApp/obj/Debug/net8.0/BlogApp.sourcelink.json
